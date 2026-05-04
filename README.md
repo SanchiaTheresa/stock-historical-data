@@ -4,7 +4,7 @@ A complete, real-time stock tracker and analytical system in Python using the Ya
 
 ## ✨ Features
 
-- **Live Tracker (`live_tracker.py`)**: Focuses on quick, live price snapshots and daily trading ranges.
+
 - **Historical & Technical Analyzer (`realtime.py`)**: Fetches 52-week price metrics, percentage returns, last 5 intraday 15m candles, and advanced technical trend analysis.
 - **Auto-Refresh**: Both scripts refresh automatically every 30 seconds.
 - **JSON Output**: All tracking data is returned in fully parsed, standard JSON format.
@@ -25,37 +25,10 @@ pip install yfinance pytz
 
 Pass any Yahoo Finance stock ticker as a command line argument (e.g., `HDFCBANK.NS`, `RELIANCE.NS`, `TMPV.NS`, `AAPL`).
 
-### 1. Live Price & Today's Range
-Use `live_tracker.py` for real-time live price tracking:
 
-```bash
-python3 live_tracker.py HDFCBANK.NS
 ```
 
-#### Output Sample:
-```json
-{
-  "timestamp": "04/05/2026, 03:52:20 PM",
-  "symbol": "HDFCBANK.NS",
-  "name": "HDFC BANK LTD",
-  "marketState": "POSTPOST",
-  "livePrice": {
-    "price": 779.4,
-    "change": 4.9,
-    "changePct": 0.63,
-    "open": 772.6,
-    "prevClose": 774.5,
-    "volume": 42805634
-  },
-  "todaysBounds": {
-    "upperBound": 786.2,
-    "lowerBound": 772.6,
-    "average": 779.64
-  }
-}
-```
-
-### 2. Historical & Technical Analysis
+### 1. Historical & Technical Analysis
 Use `realtime.py` for detailed historical analysis and technical insights:
 
 ```bash
