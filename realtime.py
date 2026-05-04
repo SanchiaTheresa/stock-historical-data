@@ -49,6 +49,7 @@ def display(historical_data: dict):
     r1y = calculate_return(current_price, one_year[0]["close"] if one_year else 0)
 
     # Price ranges
+    range_today = get_price_range(intraday)
     range_1y = get_price_range(one_year)
 
     # Technical
@@ -63,6 +64,11 @@ def display(historical_data: dict):
         "symbol": quote["symbol"],
         "name": quote["name"],
         "marketState": quote["market_state"],
+        "todaysBounds": {
+            "upperBound": range_today["upper_bound"],
+            "lowerBound": range_today["lower_bound"],
+            "average": range_today["average_close"],
+        },
         "fiftyTwoWeekBounds": {
             "upperBound": range_1y["upper_bound"],
             "lowerBound": range_1y["lower_bound"],
