@@ -1,0 +1,4 @@
+live_tracker.py
+__pycache__/
+*.pyc
+.env
